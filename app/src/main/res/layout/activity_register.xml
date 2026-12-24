@@ -25,13 +25,13 @@
             android:paddingHorizontal="32dp"
             android:paddingVertical="40dp">
 
-            <!-- Judul Utama (Di Tengah) -->
+            <!-- Judul Utama -->
             <TextView
                 android:id="@+id/tvWelcome"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/poppins"
-                android:text="Selamat Datang!!!"
+                android:text="Buat Akun Baru"
                 android:textColor="@color/deep_sage"
                 android:textSize="28sp"
                 android:textStyle="bold"
@@ -39,27 +39,22 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent" />
 
-            <!-- Sub Judul (ID sudah diganti, di Tengah) -->
-            <!-- Typo 'mangaji' diperbaiki -->
-            android:textColor="@color/deep_sage"
-            android:textSize="16sp"
-            android:textStyle="bold"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/tvWelcome" />
-
-            <!-- Ilustrasi (Di Tengah) -->
-
+            <!-- Sub Judul -->
             <TextView
                 android:id="@+id/tvSubtitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
                 android:fontFamily="@font/poppins"
-                android:text="Mari belajar mengaji!!!"
+                android:text="Mari mulai belajar mengaji!"
+                android:textColor="@color/deep_sage"
+                android:textSize="16sp"
                 android:textStyle="bold"
-                tools:layout_editor_absoluteX="81dp"
-                tools:layout_editor_absoluteY="58dp" />
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvWelcome" />
 
+            <!-- Ilustrasi -->
             <ImageView
                 android:id="@+id/ivIllustration"
                 android:layout_width="180dp"
@@ -73,7 +68,7 @@
 
             <!-- Input Email -->
             <EditText
-                android:id="@+id/etLogin"
+                android:id="@+id/etEmailRegister"
                 android:layout_width="0dp"
                 android:layout_height="56dp"
                 android:layout_marginTop="24dp"
@@ -91,25 +86,25 @@
 
             <!-- Input Password -->
             <EditText
-                android:id="@+id/etPassword"
+                android:id="@+id/etPasswordRegister"
                 android:layout_width="0dp"
                 android:layout_height="56dp"
                 android:layout_marginTop="16dp"
                 android:background="@drawable/bg_kotak_lightsage"
                 android:fontFamily="@font/poppins"
                 android:gravity="center"
-                android:hint="Password"
+                android:hint="Password (Min. 6 Karakter)"
                 android:inputType="textPassword"
                 android:textColor="@color/cream"
                 android:textColorHint="@color/soft_cream"
                 android:textSize="14sp"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/etLogin" />
+                app:layout_constraintTop_toBottomOf="@id/etEmailRegister" /> <!-- Diperbaiki -->
 
-            <!-- Tombol DAFTAR (Lebar Full, Di Tengah) -->
+            <!-- Tombol DAFTAR -->
             <Button
-                android:id="@+id/btnDaftar"
+                android:id="@+id/btnRegister"
                 android:layout_width="0dp"
                 android:layout_height="53dp"
                 android:layout_marginTop="24dp"
@@ -123,9 +118,9 @@
                 app:backgroundTint="@null"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/etPassword" />
+                app:layout_constraintTop_toBottomOf="@id/etPasswordRegister" /> <!-- Diperbaiki -->
 
-            <!-- Teks Sudah punya akun & Masuk (Sejajar di Tengah) -->
+            <!-- Teks Sudah punya akun & Masuk -->
             <LinearLayout
                 android:id="@+id/llMasuk"
                 android:layout_width="wrap_content"
@@ -135,7 +130,7 @@
                 android:orientation="horizontal"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/btnDaftar">
+                app:layout_constraintTop_toBottomOf="@id/btnRegister">
 
                 <TextView
                     android:layout_width="wrap_content"

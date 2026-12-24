@@ -10,16 +10,28 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Mengajiku">
+        android:theme="@style/Theme.Mengajiku"
+        tools:targetApi="31">
+
+        <!-- 1. SplashActivity adalah SATU-SATUNYA pintu masuk utama aplikasi -->
         <activity
-            android:name=".MainActivity"
-            android:exported="true">
+            android:name=".SplashActivity"
+            android:theme="@style/Theme.Mengajiku.Splash"
+        android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- 2. Activity lainnya didaftarkan di sini tanpa intent-filter MAIN -->
+        <activity android:name=".WelcomeActivity" android:exported="false" />
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".RegisterActivity" android:exported="false" />
+
+        <!-- MainActivity ini nanti jadi halaman utama setelah login -->
+        <activity android:name=".MainActivity" android:exported="false" />
+
     </application>
 
 </manifest>

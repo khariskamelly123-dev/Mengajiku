@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream">
+
+    <LinearLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        android:background="@drawable/bg_kotak_hijaumuda"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:src="@drawable/back"
+            app:tint="@color/deep_sage" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/poppins"
+            android:gravity="center"
+            android:text="Illa "
+            android:textColor="@color/deep_sage"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- Spacer agar teks tetap di tengah -->
+        <View
+            android:layout_width="32dp"
+            android:layout_height="32dp" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerLayout">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- KOTAK MATERI -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardBackgroundColor="@android:color/transparent"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_kotak_hijaumuda"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
+                        android:text="Materi"
+                        android:textColor="@color/deep_sage"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="12dp"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
+                        android:text="Semua tulisan illa (اِلاَّ) di akhir kalimat dengan tanda waqaf di Al-Qur'an dibaca washal (lanjut ke bacaan berikutnya tanpa berhenti untuk bernafas), kecuali 3."
+                        android:textColor="@color/deep_sage"
+                        android:textSize="15sp"
+                        android:lineSpacingExtra="4dp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- KOTAK CONTOH -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                app:cardBackgroundColor="@android:color/transparent"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_kotak_hijaumuda"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
+                        android:text="Contoh"
+                        android:textColor="@color/deep_sage"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="16dp"/>
+
+                    <!-- Teks Arab -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
+                        android:gravity="center"
+                        android:text="بَعْضٍ ۚ إِلَّا تَفْعَلُوهُ"
+                        android:textColor="@color/deep_sage"
+                        android:textSize="36sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
+                        android:text="QS. Al-Anfal : 73"
+                        android:textColor="@color/deep_sage"
+                        android:textSize="15sp"
+                        android:gravity="center" />
+
+                    <!-- TOMBOL DENGARKAN -->
+                    <Button
+                        android:id="@+id/btnDengarkanContoh1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:backgroundTint="@color/deep_sage"
+                        android:drawableStart="@android:drawable/ic_media_play"
+                        android:drawableTint="@android:color/white"
+                        android:fontFamily="@font/poppins"
+                        android:padding="12dp"
+                        android:text="Dengarkan Contoh"
+                        android:textAllCaps="false"
+                        android:textColor="@color/cream"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
+                        android:text="فِى ٱلْـَٔاخِرَةِ إِلاَّ قَلِيلٌ (٣٨) إِلاَّ تَنفِرُواُ۟"
+                        android:textColor="@color/deep_sage"
+                        android:textSize="30sp"
+                        android:gravity="center" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
+                        android:text="QS. At-Taubah : 39"
+                        android:textColor="@color/deep_sage"
+                        android:textSize="15sp"
+                        android:gravity="center" />
+
+                    <!-- TOMBOL DENGARKAN -->
+                    <Button
+                        android:id="@+id/btnDengarkanContoh2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:backgroundTint="@color/deep_sage"
+                        android:drawableStart="@android:drawable/ic_media_play"
+                        android:drawableTint="@android:color/white"
+                        android:fontFamily="@font/poppins"
+                        android:padding="12dp"
+                        android:text="Dengarkan Contoh"
+                        android:textAllCaps="false"
+                        android:textColor="@color/cream"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
+                        android:text="شَيْءٍ قَدِيْرٌ (٣٩) اِلاَّ تَـنْصُرُوْهُُ"
+                        android:textColor="@color/deep_sage"
+                        android:textSize="30sp"
+                        android:gravity="center" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
+                        android:text="QS. At-Taubah : 40"
+                        android:textColor="@color/deep_sage"
+                        android:textSize="15sp"
+                        android:gravity="center" />
+
+                    <!-- TOMBOL DENGARKAN -->
+                    <Button
+                        android:id="@+id/btnDengarkanContoh3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:backgroundTint="@color/deep_sage"
+                        android:drawableStart="@android:drawable/ic_media_play"
+                        android:drawableTint="@android:color/white"
+                        android:fontFamily="@font/poppins"
+                        android:padding="12dp"
+                        android:text="Dengarkan Contoh"
+                        android:textAllCaps="false"
+                        android:textColor="@color/cream"
+                        android:textSize="14sp" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

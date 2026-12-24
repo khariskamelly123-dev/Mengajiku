@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "193348777780",
+    "project_id": "mengajiku-19120",
+    "storage_bucket": "mengajiku-19120.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193348777780:android:4eb7a6aac06658c5701761",
+        "android_client_info": {
+          "package_name": "com.example.mengajiku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAINyKd3SjA3JqBufcNKPeU58HZE4EJz_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
